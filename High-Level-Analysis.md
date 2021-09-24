@@ -22,4 +22,4 @@
 
 ## Admin: Manage reported users
 
-## NYC Open Data: List Outdoor Activity Locations
+## NYC Open Data: List Outdoor Recreation Locations and Handle Reservations
