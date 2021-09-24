@@ -2,6 +2,16 @@
 
 # User Personas
 
+## User: 
+
+The users in our applications are individuals who seek to connect with others for outdoor recreational activites. 
+
+## Admin:
+
+The administrator(s) are the developers (i.e. Team 3). 
+
+## Data: 
+
 # Epics
 
 ## User: Create account
