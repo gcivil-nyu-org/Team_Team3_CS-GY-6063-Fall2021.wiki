@@ -12,7 +12,7 @@
 
 ## User: Join an event
 
-## User: Cancel events 
+## User: Cancel from an event
 
 ## User: Report no-shows
 
