@@ -4,20 +4,20 @@
 
 # Epics
 
-#User: Create account
+## User: Create account
 
-#User: Create Profile based on Outdoor Interests
+## User: Create Profile based on Outdoor Interests
 
-#User: Create an event
+## User: Create an event
 
-#User: Join an event
+## User: Join an event
 
-#User: Cancel events 
+## User: Cancel events 
 
-#User: Report no-shows
+## User: Report no-shows
 
-#User: Report inappropriate behavior
+## User: Report inappropriate behavior
 
-#User: Connect with Outdoor Squad 
+## User: Connect with Outdoor Squad 
 
-#Admin: Manage reported users
+## Admin: Manage reported users
