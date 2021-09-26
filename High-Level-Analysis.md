@@ -14,7 +14,7 @@ The administrator(s) are the developers (i.e. Team 3). For now, they do not requ
 
 ## Data Sources:
 
-The database includes a list of all available NYC facilities where the user can create an event. This data is pulled from the NYC Department of Parks and Recreation. The database also includes data generated within the application: all events and user profiles. 
+The application includes a listing of all NYC facilities where the user can create an event. This data is pulled from the NYC Department of Parks and Recreation. The database also includes data generated within the application by users: all events and user profiles. 
 
 # Epics
 
@@ -48,7 +48,7 @@ Users can report other users for inappropriate and/or harmful behavior within th
 Administrators will have the ability to review inappropriate behavior reported by users, as well as remove flagged users from the application as necessary.
 
 ## Data Sources: List Outdoor Recreation Locations 
-We use NYC open data to populate our database with outdoor recreation areas and facilities. 
+We use NYC open data to connect users to NYC outdoor recreation areas and facilities of interest. 
 
 ## Data Sources: User and Event Information
-The database will also be populated with user and event information generated from the application.
+Users will be able to see relevant information about the events they are attending and other users in their Outdoor Squad. This data comes from user interaction within the application. 
