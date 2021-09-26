@@ -22,29 +22,29 @@ The application includes a listing of all NYC facilities where the user can crea
 
 Users can register for our application by providing an email address and password. They can use this information to log into the application. If desired, they can change their email address and password. If they forget their password, they have the option to reset their password. 
 
-## User: Create Profile 
+## User: User Profile 
 
-Users can create a profile with their name, activity interests, experience level, and location. They can make updates to information in their profile, as necessary. 
+Users can create a profile with their name, activity interests, experience level, and location. They can make updates to the information in their profile, as necessary. Users can also delete their profiles.
 
-## User: Create an event
+## User: Message Other Users
+Users can message their Outdoor Squad to chat, hang out with each other, etc. 
+
+## User: Create an Event
 Users can determine the activities/facilities available in their desired locations, and create an event by filling out an event details form. They will receive confirmation their squad has been formed. If necessary for their event, the application will direct users to the NYC parks website to make a reservation. 
 
-## User: Join an event
-Users can discover what events are available based on their interest, time, and location preferences. They can become part of the squad of event participants and receive confirmation of the event(s) they are attending. 
+## User: Join an Event
+Users can discover what events are available based on their interests, time, and location preferences. They can become part of the squad of event participants and receive confirmation of the event(s) they are attending. 
 
 ## User: Event Cancellation
 Users can cancel attendance up to 2 hours before an event, whether they created or joined the event. If there is a cancellation, users with location and activity preferences that match the event are notified that a spot has opened up in the event squad. Users receive confirmation that the application has pinged other users to fill up the available spots, and if the event then fills up, receive confirmation that their squad has re-formed. 
 
-## User: Connect with Outdoor Squad
-Users can message their Outdoor Squad to chat, hang out with each other, etc. 
+## User: Report No-shows
+Users can report other users for not showing up to the event without first canceling. 
 
-## User: Report no-shows
-Users can report other users for not showing up to the event without first cancelling. 
-
-## User: Report inappropriate behavior
+## User: Report Inappropriate Behavior
 Users can report other users for inappropriate and/or harmful behavior within the scope of the application (messaging, while participating in events, etc.). 
 
-## Admin: Manage reported users
+## Admin: Manage Reported Users
 Administrators will have the ability to review inappropriate behavior reported by users, as well as remove flagged users from the application as necessary.
 
 ## Data Sources: List Outdoor Recreation Locations 
