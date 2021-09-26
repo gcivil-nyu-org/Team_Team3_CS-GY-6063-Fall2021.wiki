@@ -20,7 +20,7 @@ The database includes a list of all available NYC facilities where the user can 
 
 ## User: User Registration & Management 
 
-Users can register for our application by providing an email address and password. They can use this information to log into the application. If desired, they can change their email address and password. 
+Users can register for our application by providing an email address and password. They can use this information to log into the application. If desired, they can change their email address and password. Additionally, they forget their password, they have the option to reset their password. 
 
 ## User: Create Profile 
 
