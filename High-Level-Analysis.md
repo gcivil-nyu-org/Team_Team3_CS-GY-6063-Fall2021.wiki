@@ -27,7 +27,7 @@ Users can register for our application by providing an email address and passwor
 Users can create a profile with their name, activity interests, experience level, and location. They can make updates to information in their profile, as necessary. 
 
 ## User: Create an event
-Users can determine the activities/facilities available in their desired locations, and create an event by filling out an event details form. They can receive confirmation their squad has been formed, and are directed to the NYC parks website to make a reservation. 
+Users can determine the activities/facilities available in their desired locations, and create an event by filling out an event details form. They can receive confirmation their squad has been formed. If necessary for their event, the user is directed to the NYC parks website to make a reservation. 
 
 ## User: Join an event
 Users can discover what events are available based on their interest, time, and location preferences. They can become part of the squad of event participants and receive confirmation of the events they are attending. 
