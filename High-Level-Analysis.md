@@ -50,5 +50,5 @@ Administrators will have the ability to review inappropriate behavior reported b
 ## Data Sources: List Outdoor Recreation Locations 
 We use NYC open data to connect users to NYC outdoor recreation areas and facilities of interest. 
 
-## Data Sources: User and Event Information
+## Data Sources: See User and Event Information
 Users will be able to see relevant information about the events they are attending and other users in their Outdoor Squad. This data comes from user interaction within the application. 
