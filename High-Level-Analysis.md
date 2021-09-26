@@ -18,7 +18,7 @@ The database includes a list of all available NYC facilities where the user can 
 
 # Epics
 
-## User: Create account
+## User: User Registration & Management 
 
 Users can register for our application by providing an email address and password. They can use this information to log into the application. They can change their email address and password, as necessary. 
 
