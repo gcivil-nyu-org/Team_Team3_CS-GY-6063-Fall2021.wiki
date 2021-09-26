@@ -35,7 +35,7 @@ Users can determine the activities/facilities available in their desired locatio
 ## User: Join an Event
 Users can discover what events are available based on their interests, time, and location preferences. They can become part of the squad of event participants and receive confirmation of the event(s) they are attending. 
 
-## User: Event Cancellation
+## User: Event Cancellations
 Users can cancel attendance up to 2 hours before an event, whether they created or joined the event. If there is a cancellation, users with location and activity preferences that match the event are notified that a spot has opened up in the event squad. Users receive confirmation that the application has pinged other users to fill up the available spots, and if the event then fills up, receive confirmation that their squad has re-formed. 
 
 ## User: Report No-shows
