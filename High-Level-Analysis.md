@@ -48,7 +48,7 @@ Users can report other users for inappropriate and/or harmful behavior within th
 Administrators will have the ability to review inappropriate behavior reported by users, as well as remove flagged users from the application as necessary.
 
 ## Data Sources: List Outdoor Recreation Locations 
-We will use NYC open data to connect users to a list of NYC outdoor recreation areas and facilities of interest. 
+We will connect to NYC Open Data to provide a list of NYC outdoor recreation areas and facilities. 
 
 ## Data Sources: See User and Event Information
-Users will be able to see relevant information about the events they are attending and other users in their Outdoor Squad. This data comes from information users have inputted within the application. 
+Users will be able to see relevant information about the events they are attending and other users in their Outdoor Squad. This data comes from information users have inputted within the application, and lives in the database behind the application.  
