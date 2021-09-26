@@ -6,7 +6,7 @@
 
 ## User:
 
-The users in our application are individuals interested in connecting with others to participate in outdoor activities/sports. Users can register for an account and create a profile with their activity interests, experience level, and location. Users can create and/or join events depending on their interests. Users can also message their Outdoor Squad (other users they have participated in events before) to further engage with the platform and community. 
+The users in our application are individuals interested in connecting with others to participate in outdoor activities/sports. Users can register for an account and create a profile with their activity interests, experience level, and location. Users can create and/or join events depending on their interests. Users can also message their Outdoor Squad (other users they have interacted with for events in the application) to further engage with the platform and community. 
 
 ## Admin:
 
