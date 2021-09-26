@@ -1,6 +1,6 @@
 # High-Level Context Diagram
 
-![](file:///Users/jaspreetkaur/Downloads/Team%203%20Context%20Diagram%20w_%20Epics.jpg)
+![](https://imgur.com/8gHpv0p)
 
 # User Personas
 
