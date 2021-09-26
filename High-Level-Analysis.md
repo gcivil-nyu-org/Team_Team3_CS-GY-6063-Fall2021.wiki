@@ -20,23 +20,23 @@ The database includes a list of all available NYC facilities where the user can 
 
 ## User: User Registration & Management 
 
-Users can register for our application by providing an email address and password. They can use this information to log into the application. If desired, they can change their email address and password. Additionally, they forget their password, they have the option to reset their password. 
+Users can register for our application by providing an email address and password. They can use this information to log into the application. If desired, they can change their email address and password. If they forget their password, they have the option to reset their password. 
 
 ## User: Create Profile 
 
 Users can create a profile with their name, activity interests, experience level, and location. They can make updates to information in their profile, as necessary. 
 
 ## User: Create an event
-Users can determine the activities/facilities available in their desired locations, and create an event by filling out an event details form. They can receive confirmation their squad has been formed. If necessary for their event, the user is directed to the NYC parks website to make a reservation. 
+Users can determine the activities/facilities available in their desired locations, and create an event by filling out an event details form. They will receive confirmation their squad has been formed. If necessary for their event, the application will direct users to the NYC parks website to make a reservation. 
 
 ## User: Join an event
-Users can discover what events are available based on their interest, time, and location preferences. They can become part of the squad of event participants and receive confirmation of the events they are attending. 
+Users can discover what events are available based on their interest, time, and location preferences. They can become part of the squad of event participants and receive confirmation of the event(s) they are attending. 
 
 ## User: Event Cancellation
-Users can cancel attendance up to 2 hours before an event, whether they created or joined the event. If there is a cancellation, users can receive confirmation that the application has pinged other users to fill up the available spots. 
+Users can cancel attendance up to 2 hours before an event, whether they created or joined the event. If there is a cancellation, users with location and activity preferences that match the event are notified that a spot has opened up in the event squad. Users receive confirmation that the application has pinged other users to fill up the available spots, and if the event then fills up, receive confirmation that their squad has re-formed. 
 
 ## User: Connect with Outdoor Squad
-Users can message their Outdoor Squad to chat, set up other events, etc. 
+Users can message their Outdoor Squad to chat, hang out with each other, etc. 
 
 ## User: Report no-shows
 Users can report other users for not showing up to the event without first cancelling. 
@@ -48,7 +48,7 @@ Users can report other users for inappropriate and/or harmful behavior within th
 Administrators will have the ability to review inappropriate behavior reported by users, as well as removed flagged users from the application as necessary.
 
 ## Data Sources: List Outdoor Recreation Locations 
-We use NYC open data to populate our database with outdoor recreation areas. 
+We use NYC open data to populate our database with outdoor recreation areas and facilities. 
 
 ## Data Sources: User and Event Information
 The database will also be populated with user and event information generated from the application.
