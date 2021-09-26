@@ -51,4 +51,4 @@ Administrators will have the ability to review inappropriate behavior reported b
 We will use NYC Open Data to provide a list of NYC outdoor recreation areas and facilities. 
 
 ## Data Sources: Handle User and Event Information
-Users will be able to see relevant information about nearby events of interest, the events they are attending, and other users in their Outdoor Squad. This data comes from information users have inputted within the application, and lives in the database behind the application.  
+Users will be able to see relevant information about nearby events of interest, the events they are attending, and other users in their Outdoor Squad. This data comes from information users have inputted within the application, and lives in the database "behind" the application.  
