@@ -42,8 +42,8 @@ We are gathering data from NYC open data to populate our database with outdoor r
 
 ## Admin: Manage reported users
 
-## Database: List Outdoor Recreation Locations and Handle Reservations
-We use NYC open data to populate our database with outdoor recreation areas and links to reservations. 
+## Database: List Outdoor Recreation Locations 
+We use NYC open data to populate our database with outdoor recreation areas. 
 
 ## Database: User and Event Information
 The database will also be populated with user and event information generated from the application.
