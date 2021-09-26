@@ -6,15 +6,15 @@
 
 ## User:
 
-The users in our applications are individuals who seek to connect with others for outdoor recreational activites.
+The users in our application are individuals interested in connecting with others to participate in outdoor activities/sports. Users can register for an account and create a profile with their activity interests, experience level, and location. Users can create and/or join events depending on their interests. Users can also message their Outdoor Squad (other users they have participated in events before) to further engage with the platform and community. 
 
 ## Admin:
 
-The administrator(s) are the developers (i.e. Team 3).
+The administrator(s) are the developers (i.e. Team 3). For now, they do not require a front end. The administrator makes sure the parks database is up to date (updates are rare) and reviews reported users to determine if they should be removed from the application. 
 
-## Data:
+## Database:
 
-We are gathering data from NYC open data to populate our database with outdoor recreation areas and links to reservations. We are also storing user and event information in our database.
+The database includes a list of all available NYC facilities where the user can create an event. This data is pulled from the NYC Department of Parks and Recreation. The database also includes data generated within the application: all events and user profiles. 
 
 # Epics
 
