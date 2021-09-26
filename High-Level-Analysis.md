@@ -10,7 +10,7 @@ The users in our application are individuals interested in connecting with other
 
 ## Admin:
 
-The administrator(s) are the developers (i.e. Team 3). For now, they do not require a front end. The administrator makes sure the parks database is up to date (updates are rare) and reviews reported users to determine if they should be removed from the application. 
+The administrator(s) are the developers (i.e. Team 3). For now, they do not require a front end user interface in the application. Administrators review the behavior of reported users to determine if they should be removed from the application. They also make sure the parks database is up to date (updates are rare). 
 
 ## Data Sources:
 
@@ -45,7 +45,7 @@ Users can report other users for not showing up to the event without first cance
 Users can report other users for inappropriate and/or harmful behavior within the scope of the application (messaging, while participating in events, etc.). 
 
 ## Admin: Manage reported users
-Administrators will have the ability to review inappropriate behavior reported by users, as well as removed flagged users from the application as necessary.
+Administrators will have the ability to review inappropriate behavior reported by users, as well as remove flagged users from the application as necessary.
 
 ## Data Sources: List Outdoor Recreation Locations 
 We use NYC open data to populate our database with outdoor recreation areas and facilities. 
