@@ -12,7 +12,7 @@ The users in our application are individuals interested in connecting with other
 
 The administrator(s) are the developers (i.e. Team 3). For now, they do not require a front end. The administrator makes sure the parks database is up to date (updates are rare) and reviews reported users to determine if they should be removed from the application. 
 
-## Database:
+## Data Sources:
 
 The database includes a list of all available NYC facilities where the user can create an event. This data is pulled from the NYC Department of Parks and Recreation. The database also includes data generated within the application: all events and user profiles. 
 
@@ -47,8 +47,8 @@ Users can report other users for inappropriate and/or harmful behavior within th
 ## Admin: Manage reported users
 Administrators will have the ability to review inappropriate behavior reported by users, as well as removed flagged users from the application as necessary.
 
-## Database: List Outdoor Recreation Locations 
+## Data Sources: List Outdoor Recreation Locations 
 We use NYC open data to populate our database with outdoor recreation areas. 
 
-## Database: User and Event Information
+## Data Sources: User and Event Information
 The database will also be populated with user and event information generated from the application.
