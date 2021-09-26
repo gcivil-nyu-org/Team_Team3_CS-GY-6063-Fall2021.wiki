@@ -22,7 +22,9 @@ The database includes a list of all available NYC facilities where the user can 
 
 Users can register for our application by providing an email address and password. They can use this information to log into the application. They can change their email address and password, as necessary. 
 
-## User: Create Profile based on Outdoor Interests
+## User: Create Profile 
+
+Users can create a profile with their name, activity interests, experience level, and location. They can make updates to information in their profile as necessary. 
 
 ## User: Create an event
 
