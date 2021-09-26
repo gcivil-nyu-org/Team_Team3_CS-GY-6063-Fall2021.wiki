@@ -1,8 +1,6 @@
 # High-Level Context Diagram
 
-![](https://imgur.com/8gHpv0p)
-
-![](https://drive.google.com/file/d/1ZMVSRYJpBPwCNTvvn8HWMx4qkX7QPRRg/view?usp=sharing)
+![](https://github.com/gcivil-nyu-org/Team_Team3_CS-GY-6063-Fall2021/blob/develop/Team%203%20Context%20Diagram%20w_%20Epics.jpg)
 
 # User Personas
 
