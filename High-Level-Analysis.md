@@ -20,31 +20,32 @@ The database includes a list of all available NYC facilities where the user can 
 
 ## User: User Registration & Management 
 
-Users can register for our application by providing an email address and password. They can use this information to log into the application. They can change their email address and password, as necessary. 
+Users can register for our application by providing an email address and password. They can use this information to log into the application. If desired, they can change their email address and password. 
 
 ## User: Create Profile 
 
-Users can create a profile with their name, activity interests, experience level, and location. They can make updates to information in their profile as necessary. 
+Users can create a profile with their name, activity interests, experience level, and location. They can make updates to information in their profile, as necessary. 
 
 ## User: Create an event
-
-- As a user, I want to browse the map to discover what activities are available in my location of interest
-- As a user, I want to filter facilities based on my outdoor/sports interests to make a choice
-- As a user, I want to create an event by filling out the event details form
-- As a user, I want to receive confirmation that my squad has been formed so I can play a game
-- As a user, I want to be able to be directed to the NYC Parks websites to make reservations once my squad is formed
+Users can determine the activities/facilities available in their desired locations, and create an event by filling out an event details form. They can receive confirmation their squad has been formed, and are directed to the NYC parks website to make a reservation. 
 
 ## User: Join an event
+Users can discover what events are available based on their interest, time, and location preferences. They can become part of the squad of event participants and receive confirmation of the events they are attending. 
 
-## User: Cancel from an event
-
-## User: Report no-shows
-
-## User: Report inappropriate behavior
+## User: Event Cancellation
+Users can cancel attendance up to 2 hours before an event, whether they created or joined the event. If there is a cancellation, users can receive confirmation that the application has pinged other users to fill up the available spots. 
 
 ## User: Connect with Outdoor Squad
+Users can message their Outdoor Squad to chat, set up other events, etc. 
+
+## User: Report no-shows
+Users can report other users for not showing up to the event without first cancelling. 
+
+## User: Report inappropriate behavior
+Users can report other users for inappropriate and/or harmful behavior within the scope of the application (messaging, while participating in events, etc.). 
 
 ## Admin: Manage reported users
+Administrators will have the ability to review inappropriate behavior reported by users, as well as removed flagged users from the application as necessary.
 
 ## Database: List Outdoor Recreation Locations 
 We use NYC open data to populate our database with outdoor recreation areas. 
