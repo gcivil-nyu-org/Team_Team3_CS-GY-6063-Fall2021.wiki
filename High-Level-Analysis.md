@@ -22,6 +22,11 @@ The application includes a listing of all NYC facilities where the user can crea
 
 Users can register for our application by providing an email address and password. They can use this information to log into the application. If desired, they can change their email address and password. If they forget their password, they have the option to reset their password.
 
+* As a user, I want to create an account by providing a first and last name, email, and password, so I can start using the application.
+* As a user, I want to log into my account using my correct email and password so that I can interact with the application. 
+* As a user, I want to see an error message if I enter an incorrect email-password combination, and be able to attempt logging in again.
+* As a user, I want to be able to reset my password so that I can log back in if I forget it.
+
 ## User: User Profile
 
 Users can create a profile with their name, activity interests, experience level, and location. They can make updates to the information in their profile, as necessary. Users can also delete their profiles.
