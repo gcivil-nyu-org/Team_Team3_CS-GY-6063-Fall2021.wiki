@@ -5,3 +5,6 @@
 
 ## User Login
 ![User login](./assets/images/Login.png)
+
+## Creating an Event
+![Creating an Event](./assets/images/Create-Event.png)
