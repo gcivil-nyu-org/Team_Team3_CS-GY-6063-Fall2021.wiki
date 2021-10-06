@@ -71,4 +71,4 @@ Users will be able to see relevant information about nearby events of interest, 
 
 ## User: Account Registration & Management
 
-![Account Registration and Management Activity Diagram](Account-Registration-And-Management-Activity-Diagram.jpg)
+![Account Registration and Management Activity Diagram](./assets/images/Account-Registration-And-Management-Activity-Diagram.jpg)
